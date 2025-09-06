@@ -1,2 +1,1 @@
-# Inicializa el paquete principal
-from .run import main
+from . import *

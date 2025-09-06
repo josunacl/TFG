@@ -18,7 +18,7 @@ def ensure_requirements():
         print("⚠️ No se encontró requirements.txt, se asume que ya están instaladas las dependencias.")
 
 def main():
-    ensure_requirements()
+    #ensure_requirements()
     app.run(debug=True, port=8050)
 
 if __name__ == "__main__":

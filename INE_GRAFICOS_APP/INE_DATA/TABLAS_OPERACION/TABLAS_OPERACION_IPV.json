@@ -1,0 +1,308 @@
+[
+  {
+    "Id": 25174,
+    "Nombre": "Ponderaciones IPV nacional: general, vivienda nueva y de segunda mano.",
+    "Codigo": "CCAA_P",
+    "Periodicidad": {
+      "Id": 12,
+      "Nombre": "Anual",
+      "Codigo": "A"
+    },
+    "Publicacion": {
+      "Id": 48,
+      "Nombre": "Índice de Precios de Vivienda. Ponderaciones",
+      "Periodicidad": {
+        "Id": 12,
+        "Nombre": "Anual",
+        "Codigo": "A"
+      },
+      "Operacion": [
+        {
+          "Id": 15,
+          "Cod_IOE": "30457",
+          "Nombre": "Índice de Precios de la Vivienda (IPV)",
+          "Codigo": "IPV"
+        }
+      ],
+      "PubFechaAct": {
+        "Id": 12059,
+        "Nombre": "Índice de Precios de Vivienda. Ponderaciones Año 2025",
+        "Fecha": 1749193200000,
+        "FK_Periodo": 28,
+        "Anyo": 2025
+      }
+    },
+    "Periodo_ini": {
+      "Id": 28,
+      "Valor": 1,
+      "Periodicidad": {
+        "Id": 12,
+        "Nombre": "Anual",
+        "Codigo": "A"
+      },
+      "Dia_inicio": "1",
+      "Mes_inicio": "1",
+      "Codigo": "01",
+      "Nombre": "A",
+      "Nombre_largo": "Año"
+    },
+    "Anyo_Periodo_ini": "2008",
+    "FechaRef_fin": "null",
+    "Ultima_Modificacion": 1749193200000
+  },
+  {
+    "Id": 49300,
+    "Nombre": "Índices por CCAA: general, vivienda nueva y de segunda mano. Medias anuales",
+    "Codigo": "NAC-CCAA_M",
+    "Periodicidad": {
+      "Id": 12,
+      "Nombre": "Anual",
+      "Codigo": "A"
+    },
+    "Publicacion": {
+      "Id": 49,
+      "Nombre": "Índice de Precios de Vivienda. Medias Anuales",
+      "Periodicidad": {
+        "Id": 12,
+        "Nombre": "Anual",
+        "Codigo": "A"
+      },
+      "Operacion": [
+        {
+          "Id": 15,
+          "Cod_IOE": "30457",
+          "Nombre": "Índice de Precios de la Vivienda (IPV)",
+          "Codigo": "IPV"
+        }
+      ],
+      "PubFechaAct": {
+        "Id": 11990,
+        "Nombre": "Índice de Precios de Vivienda. Medias Anuales Año 2024",
+        "Fecha": 1741334400000,
+        "FK_Periodo": 28,
+        "Anyo": 2024
+      }
+    },
+    "Periodo_ini": {
+      "Id": 19,
+      "Valor": 1,
+      "Periodicidad": {
+        "Id": 3,
+        "Nombre": "Trimestral",
+        "Codigo": "Q"
+      },
+      "Dia_inicio": "1",
+      "Mes_inicio": "1",
+      "Codigo": "I",
+      "Nombre": "T1",
+      "Nombre_largo": "Trimestre 1/"
+    },
+    "Anyo_Periodo_ini": "2007",
+    "FechaRef_fin": "null",
+    "Ultima_Modificacion": 1741334400000
+  },
+  {
+    "Id": 25171,
+    "Nombre": "Índices por CCAA: general, vivienda nueva y de segunda mano ",
+    "Codigo": "CCAA",
+    "Periodicidad": {
+      "Id": 3,
+      "Nombre": "Trimestral",
+      "Codigo": "Q"
+    },
+    "Publicacion": {
+      "Id": 21,
+      "Nombre": "Índice de Precios de Vivienda",
+      "Periodicidad": {
+        "Id": 3,
+        "Nombre": "Trimestral",
+        "Codigo": "Q"
+      },
+      "Operacion": [
+        {
+          "Id": 15,
+          "Cod_IOE": "30457",
+          "Nombre": "Índice de Precios de la Vivienda (IPV)",
+          "Codigo": "IPV"
+        }
+      ],
+      "PubFechaAct": {
+        "Id": 11478,
+        "Nombre": "Índice de Precios de Vivienda Trimestre 2/2025",
+        "Fecha": 1757055600000,
+        "FK_Periodo": 20,
+        "Anyo": 2025
+      }
+    },
+    "Periodo_ini": {
+      "Id": 19,
+      "Valor": 1,
+      "Periodicidad": {
+        "Id": 3,
+        "Nombre": "Trimestral",
+        "Codigo": "Q"
+      },
+      "Dia_inicio": "1",
+      "Mes_inicio": "1",
+      "Codigo": "I",
+      "Nombre": "T1",
+      "Nombre_largo": "Trimestre 1/"
+    },
+    "Anyo_Periodo_ini": "2007",
+    "FechaRef_fin": "null",
+    "Ultima_Modificacion": 1757055600000
+  },
+  {
+    "Id": 25173,
+    "Nombre": "Índices por CCAA: general, vivienda nueva y de segunda mano",
+    "Codigo": "CCAA_M",
+    "Periodicidad": {
+      "Id": 12,
+      "Nombre": "Anual",
+      "Codigo": "A"
+    },
+    "Publicacion": {
+      "Id": 49,
+      "Nombre": "Índice de Precios de Vivienda. Medias Anuales",
+      "Periodicidad": {
+        "Id": 12,
+        "Nombre": "Anual",
+        "Codigo": "A"
+      },
+      "Operacion": [
+        {
+          "Id": 15,
+          "Cod_IOE": "30457",
+          "Nombre": "Índice de Precios de la Vivienda (IPV)",
+          "Codigo": "IPV"
+        }
+      ],
+      "PubFechaAct": {
+        "Id": 11990,
+        "Nombre": "Índice de Precios de Vivienda. Medias Anuales Año 2024",
+        "Fecha": 1741334400000,
+        "FK_Periodo": 28,
+        "Anyo": 2024
+      }
+    },
+    "Periodo_ini": {
+      "Id": 19,
+      "Valor": 1,
+      "Periodicidad": {
+        "Id": 3,
+        "Nombre": "Trimestral",
+        "Codigo": "Q"
+      },
+      "Dia_inicio": "1",
+      "Mes_inicio": "1",
+      "Codigo": "I",
+      "Nombre": "T1",
+      "Nombre_largo": "Trimestre 1/"
+    },
+    "Anyo_Periodo_ini": "2007",
+    "FechaRef_fin": "null",
+    "Ultima_Modificacion": 1741334400000
+  },
+  {
+    "Id": 76201,
+    "Nombre": "Índices por CCAA: general, vivienda nueva y de segunda mano. Trimestrales ",
+    "Codigo": "NAC-CCAA",
+    "Periodicidad": {
+      "Id": 3,
+      "Nombre": "Trimestral",
+      "Codigo": "Q"
+    },
+    "Publicacion": {
+      "Id": 21,
+      "Nombre": "Índice de Precios de Vivienda",
+      "Periodicidad": {
+        "Id": 3,
+        "Nombre": "Trimestral",
+        "Codigo": "Q"
+      },
+      "Operacion": [
+        {
+          "Id": 15,
+          "Cod_IOE": "30457",
+          "Nombre": "Índice de Precios de la Vivienda (IPV)",
+          "Codigo": "IPV"
+        }
+      ],
+      "PubFechaAct": {
+        "Id": 11478,
+        "Nombre": "Índice de Precios de Vivienda Trimestre 2/2025",
+        "Fecha": 1757055600000,
+        "FK_Periodo": 20,
+        "Anyo": 2025
+      }
+    },
+    "Periodo_ini": {
+      "Id": 19,
+      "Valor": 1,
+      "Periodicidad": {
+        "Id": 3,
+        "Nombre": "Trimestral",
+        "Codigo": "Q"
+      },
+      "Dia_inicio": "1",
+      "Mes_inicio": "1",
+      "Codigo": "I",
+      "Nombre": "T1",
+      "Nombre_largo": "Trimestre 1/"
+    },
+    "Anyo_Periodo_ini": "2007",
+    "FechaRef_fin": "null",
+    "Ultima_Modificacion": 1757055600000
+  },
+  {
+    "Id": 76202,
+    "Nombre": "Ponderaciones IPV nacional: general, vivienda nueva y de segunda mano.",
+    "Codigo": "NAC-CCAA_P",
+    "Periodicidad": {
+      "Id": 12,
+      "Nombre": "Anual",
+      "Codigo": "A"
+    },
+    "Publicacion": {
+      "Id": 48,
+      "Nombre": "Índice de Precios de Vivienda. Ponderaciones",
+      "Periodicidad": {
+        "Id": 12,
+        "Nombre": "Anual",
+        "Codigo": "A"
+      },
+      "Operacion": [
+        {
+          "Id": 15,
+          "Cod_IOE": "30457",
+          "Nombre": "Índice de Precios de la Vivienda (IPV)",
+          "Codigo": "IPV"
+        }
+      ],
+      "PubFechaAct": {
+        "Id": 12059,
+        "Nombre": "Índice de Precios de Vivienda. Ponderaciones Año 2025",
+        "Fecha": 1749193200000,
+        "FK_Periodo": 28,
+        "Anyo": 2025
+      }
+    },
+    "Periodo_ini": {
+      "Id": 28,
+      "Valor": 1,
+      "Periodicidad": {
+        "Id": 12,
+        "Nombre": "Anual",
+        "Codigo": "A"
+      },
+      "Dia_inicio": "1",
+      "Mes_inicio": "1",
+      "Codigo": "01",
+      "Nombre": "A",
+      "Nombre_largo": "Año"
+    },
+    "Anyo_Periodo_ini": "2008",
+    "FechaRef_fin": "null",
+    "Ultima_Modificacion": 1293879600000
+  }
+]

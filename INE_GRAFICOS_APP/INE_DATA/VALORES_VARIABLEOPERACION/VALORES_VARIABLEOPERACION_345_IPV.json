@@ -1,0 +1,26 @@
+[
+  {
+    "Id": 16463,
+    "FK_Variable": 345,
+    "Nombre": "General",
+    "Codigo": ""
+  },
+  {
+    "Id": 16464,
+    "FK_Variable": 345,
+    "Nombre": "Vivienda nueva",
+    "Codigo": "",
+    "FK_JerarquiaPadres": [
+      16463
+    ]
+  },
+  {
+    "Id": 16465,
+    "FK_Variable": 345,
+    "Nombre": "Vivienda segunda mano",
+    "Codigo": "",
+    "FK_JerarquiaPadres": [
+      16463
+    ]
+  }
+]

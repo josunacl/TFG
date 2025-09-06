@@ -1,34 +1,70 @@
-import json, requests, os
-from .files import ensure_dirs
+import os
+import json
+import requests
+from .files import ensure_dir, load_or_fetch, DATA_DIR, BASE_DIR
 
+# URL base de la API del INE
 BASE_URL = "https://servicios.ine.es/wstempus/js/ES"
 
-def get_definicion(tabla_id, raiz="INE_DATA"):
-    def_dir, _ = ensure_dirs(tabla_id, raiz)
-    file_path = os.path.join(def_dir, f"definicion_{tabla_id}.json")
-    if os.path.exists(file_path):
-        with open(file_path, "r", encoding="utf-8") as f:
-            return json.load(f)
-    url = f"{BASE_URL}/VARIABLES_TABLA/{tabla_id}"
-    r = requests.get(url)
-    print("Descargando definición de", url)
-    r.raise_for_status()
-    definicion = r.json()
-    with open(file_path, "w", encoding="utf-8") as f:
-        json.dump(definicion, f, ensure_ascii=False, indent=2)
-    return definicion
 
-def get_datos(tabla_id, raiz="INE_DATA"):
-    _, data_dir = ensure_dirs(tabla_id, raiz)
-    file_path = os.path.join(data_dir, f"datos_{tabla_id}.json")
-    if os.path.exists(file_path):
-        with open(file_path, "r", encoding="utf-8") as f:
-            return json.load(f)
-    url = f"{BASE_URL}/DATOS_TABLA/{tabla_id}"
-    print("Descargando datos de", url)
-    r = requests.get(url)
-    r.raise_for_status()
-    datos = r.json()
-    with open(file_path, "w", encoding="utf-8") as f:
-        json.dump(datos, f, ensure_ascii=False, indent=2)
-    return datos
+
+
+
+
+
+# ================================
+# FUNCIONES DE LA API DEL INE
+# ================================
+
+def get_operacion(cod_operacion, raiz=DATA_DIR):
+    """Obtiene y guarda los metadatos de una operación"""
+    path = os.path.join(raiz, "OPERACION")
+    ensure_dir(path)
+    file_path = os.path.join(path, f"{cod_operacion}.json")
+    url = f"{BASE_URL}/OPERACION/{cod_operacion}"
+    return load_or_fetch(file_path, url)
+
+
+def get_variables_operacion(cod_operacion, raiz=DATA_DIR):
+    """Obtiene las variables asociadas a una operación"""
+    path = os.path.join(raiz, "VARIABLES_OPERACION")
+    ensure_dir(path)
+    file_path = os.path.join(path, f"{cod_operacion}.json")
+    url = f"{BASE_URL}/VARIABLES_OPERACION/{cod_operacion}"
+    return load_or_fetch(file_path, url)
+
+
+def get_valores_variable(cod_variable, cod_operacion, raiz=DATA_DIR):
+    """Obtiene los valores posibles de una variable en una operación"""
+    path = os.path.join(raiz, "VALORES_VARIABLEOPERACION")
+    ensure_dir(path)
+    file_path = os.path.join(path, f"{cod_variable}_{cod_operacion}.json")
+    url = f"{BASE_URL}/VALORES_VARIABLEOPERACION/{cod_variable}/{cod_operacion}"
+    return load_or_fetch(file_path, url)
+
+
+def get_tablas_operacion(cod_operacion, raiz=DATA_DIR):
+    """Obtiene las tablas asociadas a una operación"""
+    path = os.path.join(raiz, "TABLAS_OPERACION")
+    ensure_dir(path)
+    file_path = os.path.join(path, f"{cod_operacion}.json")
+    url = f"{BASE_URL}/TABLAS_OPERACION/{cod_operacion}?det=2"
+    return load_or_fetch(file_path, url)
+
+
+def get_series_tabla(id_tabla, raiz=DATA_DIR):
+    """Obtiene las series de una tabla"""
+    path = os.path.join(raiz, "SERIES_TABLA")
+    ensure_dir(path)
+    file_path = os.path.join(path, f"{id_tabla}.json")
+    url = f"{BASE_URL}/SERIES_TABLA/{id_tabla}"
+    return load_or_fetch(file_path, url)
+
+
+def get_datos_tabla(id_tabla, raiz=DATA_DIR):
+    """Obtiene los datos de una tabla"""
+    path = os.path.join(raiz, "DATOS_TABLA")
+    ensure_dir(path)
+    file_path = os.path.join(path, f"{id_tabla}.json")
+    url = f"{BASE_URL}/DATOS_TABLA/{id_tabla}?det=2"
+    return load_or_fetch(file_path, url)
