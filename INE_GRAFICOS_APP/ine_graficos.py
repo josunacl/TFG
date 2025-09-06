@@ -98,11 +98,19 @@ for var in variables_info:
     )
 
 app.layout = html.Div([
-    html.H1("Explorador IPV – Precio Vivienda (tabla 25171)"),
-    html.Div(dropdowns),
-    html.Button("Actualizar gráfico", id="btn-update", n_clicks=0),
-    dcc.Graph(id="grafico")
-])
+    html.H2(f"Tabla {tabla_id} – {definicion['Nombre']}", style={"textAlign": "center"}),
+
+    html.Div(dropdowns, style={"display": "grid", "gridTemplateColumns": "1fr 1fr", "gap": "20px"}),
+
+    html.Div([
+        html.Button("Actualizar gráfico", id="btn-update", n_clicks=0,
+                    style={"backgroundColor": "#2c7be5", "color": "white", "padding": "10px 20px",
+                           "border": "none", "borderRadius": "5px", "cursor": "pointer"})
+    ], style={"textAlign": "center", "margin": "20px"}),
+
+    dcc.Graph(id="grafico", style={"height": "700px"})
+], style={"fontFamily": "Arial, sans-serif", "maxWidth": "1200px", "margin": "0 auto"})
+
 
 @app.callback(
     Output("grafico", "figure"),
@@ -141,9 +149,29 @@ def actualizar_grafico(n_clicks, *selecciones):
     if df.empty:
         return px.line(title="No hay datos para esa selección")
 
-    df["Fecha"] = pd.to_datetime(df["Fecha"], errors="coerce")
-    fig = px.line(df, x="Fecha", y="Valor", color="Serie",
-                  title="IPV – Precio Vivienda (tabla 25171)")
+    df["Fecha"] = df["Fecha"].apply(parse_fecha)
+    df = df.dropna(subset=["Fecha"])  # quitar nulos
+    df = df.sort_values("Fecha")
+
+    fig = px.line(
+        df,
+        x="Fecha",
+        y="Valor",
+        color="Serie",
+        title=f"Tabla {tabla_id} – {definicion['Nombre']}",
+        markers=True
+    )
+
+    fig.update_layout(
+        template="plotly_white",
+        xaxis_title="Periodo",
+        yaxis_title="Valor",
+        legend_title="Serie",
+        font=dict(size=14),
+        hovermode="x unified",
+        margin=dict(l=40, r=40, t=60, b=40)
+    )
+
     return fig
 
 

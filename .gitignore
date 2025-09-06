@@ -1,0 +1,23 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Entornos virtuales ---
+.venv/
+venv/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- VS Code ---
+.vscode/
+
+# --- Compilación / empaquetado ---
+dist/
+build/
+*.egg-info/
+
+# --- Otros ---
+.DS_Store
+Thumbs.db
