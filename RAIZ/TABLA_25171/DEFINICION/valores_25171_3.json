@@ -1,0 +1,56 @@
+[
+  {
+    "Id": 72,
+    "FK_Variable": 3,
+    "Nombre": "Dato base",
+    "Codigo": ""
+  },
+  {
+    "Id": 73,
+    "FK_Variable": 3,
+    "Nombre": "Variación trimestral",
+    "Codigo": ""
+  },
+  {
+    "Id": 74,
+    "FK_Variable": 3,
+    "Nombre": "Variación anual",
+    "Codigo": ""
+  },
+  {
+    "Id": 83,
+    "FK_Variable": 3,
+    "Nombre": "Índice",
+    "Codigo": ""
+  },
+  {
+    "Id": 85,
+    "FK_Variable": 3,
+    "Nombre": "Media anual",
+    "Codigo": "M"
+  },
+  {
+    "Id": 86,
+    "FK_Variable": 3,
+    "Nombre": "Variación anual",
+    "Codigo": ""
+  },
+  {
+    "Id": 87,
+    "FK_Variable": 3,
+    "Nombre": "Variación en lo que va de año",
+    "Codigo": ""
+  },
+  {
+    "Id": 16466,
+    "FK_Variable": 3,
+    "Nombre": "Ponderación",
+    "Codigo": "P"
+  },
+  {
+    "Id": 17056,
+    "FK_Variable": 3,
+    "Nombre": "Variación anual",
+    "Codigo": ""
+  }
+]

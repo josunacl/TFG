@@ -1,0 +1,22 @@
+[
+  {
+    "Id": 3,
+    "Nombre": "Tipo de dato",
+    "Codigo": ""
+  },
+  {
+    "Id": 70,
+    "Nombre": "Comunidades y Ciudades Autónomas",
+    "Codigo": "CCAA"
+  },
+  {
+    "Id": 345,
+    "Nombre": "Estado de la vivienda",
+    "Codigo": ""
+  },
+  {
+    "Id": 349,
+    "Nombre": "Totales Territoriales",
+    "Codigo": "NAC"
+  }
+]
